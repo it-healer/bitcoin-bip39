@@ -1,6 +1,6 @@
 {
   "name": "@it-healer/bitcoin-bip39",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "CLI application for converting BIP39 mnemonic to Bitcoin Core descriptors",
   "type": "module",
   "bin": {
@@ -20,17 +20,28 @@
   "devDependencies": {
     "esbuild": "^0.25.8"
   },
-  "files": ["bin/"],
+  "files": [
+    "bin/"
+  ],
   "scripts": {
     "test": "echo \"no tests\"",
     "prepublishOnly": "node -e \"require('fs').accessSync('bin/cli.js')\""
   },
-  "keywords": ["bitcoin", "bip39", "descriptors", "it-healer", "blockchain", "wallet"],
+  "keywords": [
+    "bitcoin",
+    "bip39",
+    "descriptors",
+    "it-healer",
+    "blockchain",
+    "wallet"
+  ],
   "author": "IT-HEALER",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/it-healer/bitcoin-bip39"
   },
-  "publishConfig": { "access": "public" }
+  "publishConfig": {
+    "access": "public"
+  }
 }
